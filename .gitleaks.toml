@@ -8,8 +8,10 @@ title = "abar-admin"
 useDefault = true
 
 [allowlist]
-description = "Generated files that hold hashes, not secrets"
+description = "Generated files that hold hashes, and the made-up key of the tests' stand-in"
 paths = [
   '''(^|/)pnpm-lock\.yaml$''',
   '''(^|/)deno\.lock$''',
 ]
+# Exactly this value, which opens nothing (e2e/stand-in.ts). Never a pattern.
+regexes = ['''^sb_publishable_e2e_stand_in$''']

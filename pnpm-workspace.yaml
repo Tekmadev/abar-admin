@@ -1,0 +1,6 @@
+# No dependency runs an install script unless it is named here, and a package published less than a
+# day ago waits.
+minimumReleaseAge: 1440
+allowBuilds:
+  sharp: false
+  unrs-resolver: false
