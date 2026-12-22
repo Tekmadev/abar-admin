@@ -1,0 +1,12 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+coverage
+playwright-report
+test-results
+.vercel
+.DS_Store
+# Settings of a real project never go in this public repo.
+.env*
+!.env.example
